@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple GitHub Page</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Optional: Use Inter font for a modern look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f8fafc; /* Slate 50 background */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Profile Card Container -->
+    <div class="w-full max-w-sm mx-4 p-8 bg-white border border-gray-200 rounded-xl shadow-2xl transition-all duration-300 hover:shadow-3xl sm:max-w-md md:max-w-lg">
+        
+        <!-- Header Section -->
+        <div class="flex flex-col items-center pb-10">
+            <!-- Placeholder Profile Image (using a simple circle for compliance) -->
+            <div class="w-24 h-24 mb-4 rounded-full bg-indigo-500 flex items-center justify-center text-white text-3xl font-bold border-4 border-indigo-200 shadow-lg">
+                J D
+            </div>
+
+            <h5 class="mb-1 text-2xl font-extrabold text-gray-900">Jodie Doe</h5>
+            <span class="text-sm text-gray-500 dark:text-gray-400 font-medium">Web Developer & Creator</span>
+        </div>
+
+        <!-- Content Section -->
+        <div class="mb-6">
+            <p class="text-gray-700 text-center mb-6 leading-relaxed">
+                Welcome to my simple page! I specialize in front-end development using modern frameworks. This website is hosted entirely via GitHub Pages.
+            </p>
+
+            <ul class="space-y-3 text-sm text-gray-700">
+                <li class="flex items-center">
+                    <svg class="w-5 h-5 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    <span class="font-semibold">Skills:</span> HTML5, CSS3 (Tailwind), JavaScript, React
+                </li>
+                <li class="flex items-center">
+                    <svg class="w-5 h-5 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-7 13h4a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2h4"></path></svg>
+                    <span class="font-semibold">Contact:</span> jodie@example.com
+                </li>
+            </ul>
+        </div>
+
+        <!-- Call to Action / Links -->
+        <div class="flex mt-6 space-x-3 justify-center">
+            <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-center text-white bg-indigo-600 rounded-lg hover:bg-indigo-700 focus:ring-4 focus:outline-none focus:ring-indigo-300 shadow-md transition-colors">
+                View Portfolio
+            </a>
+            <a href="https://github.com/new" target="_blank" class="inline-flex items-center px-4 py-2 text-sm font-medium text-center text-gray-900 bg-white border border-gray-300 rounded-lg hover:bg-gray-100 focus:ring-4 focus:outline-none focus:ring-gray-200 shadow-md transition-colors">
+                Visit GitHub
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
